@@ -1,5 +1,6 @@
+<!-- Original Coding Banner Restored -->
 <div align="center">
-  <img src="https://static.vecteezy.com/system/resources/thumbnails/006/198/867/small/abstract-modern-tech-of-programming-code-screen-developer-free-photo.jpg" alt="Coding Banner" width="100%" style="border-radius: 10px;" />
+  <img src="https://static.vecteezy.com/system/resources/thumbnails/006/198/867/small/abstract-modern-tech-of-programming-code-screen-developer-free-photo.jpg" alt="Coding Banner" width="100%" />
 </div>
 
 <br>
@@ -16,9 +17,9 @@
 
 <br>
 
-<table align="center" style="border: none; background: transparent;">
+<table align="center">
   <tr>
-    <td width="70%" style="border: none;">
+    <td width="70%">
       <h2>⚡ About Me</h2>
       <ul>
         <li>📍 Based in <b>Jaipur, Rajasthan</b>.</li>
@@ -26,14 +27,14 @@
         <li>🌱 I’m currently learning advanced topics in Natural Language Processing (NLP), Generative AI, and system design. Also on the way of becoming a full stack developer.</li>
         <li>💡 Actively proposing innovative software solutions, OCR integrations, and RAG architectures in technical fests and hackathons.</li>
         <li>💞️ I’m looking to collaborate on AI-driven applications, open-source tools, and projects involving prompt optimization and automation.</li>
-        <li>💬 Ask me about <b>React, Java, Python,  full-stack development, or AI/ML </b>.</li>
-        <li>📫 How to reach me: <a href="mailto:pankajkhicharabc3@gmail.com">📧 Email Me</a> | <a href="https://linkedin.com/in/pankaj-kumar-499b86333" target="_blank">🔗 LinkedIn</a></li>
+        <li>💬 Ask me about <b>React, Java, Python, full-stack development, or AI/ML</b>.</li>
+        <li>📫 How to reach me: <a href="mailto:pankajkhicharabc3@gmail.com">📧 Email Me</a> | <a href="https://linkedin.com/in/pankaj-kumar-499b86333">🔗 LinkedIn</a></li>
         <li>😄 Pronouns: He/Him</li>
         <li>⚡ Fun fact: I love crafting prompts that make AI do amazing things — it's like giving instructions to a super-intelligent genie! ✨</li>
       </ul>
     </td>
-    <td width="30%" align="center" style="border: none;">
-      <img src="https://media.tenor.com/7rp7aAKf52cAAAAm/ai-grok.webp" alt="AI GIF" width="250" style="border-radius: 10px;" />
+    <td width="30%" align="center">
+      <img src="https://media.tenor.com/7rp7aAKf52cAAAAm/ai-grok.webp" alt="AI GIF" width="230" />
     </td>
   </tr>
 </table>
@@ -45,46 +46,56 @@
 <div align="center">
   
   <h3>🖥️ Frontend & UI</h3>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="55" height="55" hspace="15" vspace="10" title="React" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" alt="Angular" width="55" height="55" hspace="15" vspace="10" title="Angular" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="55" height="55" hspace="15" vspace="10" title="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="55" height="55" hspace="15" vspace="10" title="Tailwind CSS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="55" height="55" hspace="15" vspace="10" title="Bootstrap" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" width="55" height="55" hspace="15" vspace="10" title="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" width="55" height="55" hspace="15" vspace="10" title="CSS3" />
+  <p>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="48" height="48" title="React" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angularjs/angularjs-original.svg" alt="Angular" width="48" height="48" title="Angular" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" title="JavaScript" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" alt="Tailwind CSS" width="48" height="48" title="Tailwind CSS" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="48" height="48" title="Bootstrap" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" title="HTML5" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" title="CSS3" />
+  </p>
 
   <h3>⚙️ Backend & Cloud Architecture</h3>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="55" height="55" hspace="15" vspace="10" title="Node.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="Express.js" width="55" height="55" hspace="15" vspace="10" title="Express.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="Django" width="55" height="55" hspace="15" vspace="10" title="Django" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" alt="Flask" width="55" height="55" hspace="15" vspace="10" title="Flask" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" width="55" height="55" hspace="15" vspace="10" title="PHP" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="55" height="55" hspace="15" vspace="10" title="AWS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="55" height="55" hspace="15" vspace="10" title="Docker" />
+  <p>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" title="Node.js" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="Express.js" width="48" height="48" title="Express.js" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain.svg" alt="Django" width="48" height="48" title="Django" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flask/flask-original.svg" alt="Flask" width="48" height="48" title="Flask" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" alt="PHP" width="48" height="48" title="PHP" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="48" height="48" title="AWS" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" title="Docker" />
+  </p>
 
   <h3>🤖 AI, ML & Data Engineering</h3>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="55" height="55" hspace="15" vspace="10" title="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="55" height="55" hspace="15" vspace="10" title="TensorFlow" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="55" height="55" hspace="15" vspace="10" title="PyTorch" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-Learn" width="55" height="55" hspace="15" vspace="10" title="Scikit-Learn" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" width="55" height="55" hspace="15" vspace="10" title="Pandas" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" alt="OpenCV" width="55" height="55" hspace="15" vspace="10" title="OpenCV" />
+  <p>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="48" height="48" title="Python" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" width="48" height="48" title="TensorFlow" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="48" height="48" title="PyTorch" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" alt="Scikit-Learn" width="48" height="48" title="Scikit-Learn" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" title="Pandas" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/opencv/opencv-original.svg" alt="OpenCV" width="48" height="48" title="OpenCV" />
+  </p>
 
   <h3>🗄️ Databases & BaaS</h3>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="55" height="55" hspace="15" vspace="10" title="MongoDB" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" width="55" height="55" hspace="15" vspace="10" title="MySQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="55" height="55" hspace="15" vspace="10" title="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" alt="Firebase" width="55" height="55" hspace="15" vspace="10" title="Firebase" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/appwrite/appwrite-original.svg" alt="Appwrite" width="55" height="55" hspace="15" vspace="10" title="Appwrite" />
+  <p>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" title="MongoDB" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" title="MySQL" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" title="PostgreSQL" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" alt="Firebase" width="48" height="48" title="Firebase" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/appwrite/appwrite-original.svg" alt="Appwrite" width="48" height="48" title="Appwrite" />
+  </p>
 
   <h3>🎮 Core, Immersive Tech & Design</h3>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" width="55" height="55" hspace="15" vspace="10" title="C" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" width="55" height="55" hspace="15" vspace="10" title="C++" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="55" height="55" hspace="15" vspace="10" title="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" width="55" height="55" hspace="15" vspace="10" title="Linux" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" alt="Unity" width="55" height="55" hspace="15" vspace="10" title="Unity" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" alt="Blender" width="55" height="55" hspace="15" vspace="10" title="Blender" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" width="55" height="55" hspace="15" vspace="10" title="Figma" />
+  <p>
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="C" width="48" height="48" title="C" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" title="C++" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="48" height="48" title="Java" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" title="Linux" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/unity/unity-original.svg" alt="Unity" width="48" height="48" title="Unity" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blender/blender-original.svg" alt="Blender" width="48" height="48" title="Blender" />&nbsp;&nbsp;
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" alt="Figma" width="48" height="48" title="Figma" />
+  </p>
   
 </div>
 
@@ -93,8 +104,8 @@
 <h2 align="center">📈 GitHub Analytics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=pankaj-choudhary786&show_icons=true&theme=dracula&hide_border=true" width="48%" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=pankaj-choudhary786&layout=compact&theme=dracula&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=pankaj-choudhary786&show_icons=true&theme=dracula&hide_border=true" height="175" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pankaj-choudhary786&layout=compact&theme=dracula&hide_border=true" height="175" alt="Top Languages" />
 </p>
 
 <br>
@@ -102,7 +113,7 @@
 <h2 align="center">📊 GitHub Contribution Graph</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pankaj-choudhary786&theme=github-compact&hide_border=true" width="100%"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pankaj-choudhary786&theme=dracula&hide_border=true" width="100%" alt="Contribution Graph" />
 </p>
 
 <br>
@@ -115,13 +126,10 @@
 
 <br>
 
-
-
-
-<h2 align="center">💬 Dev Quote i follow</h2>
+<h2 align="center">💬 Dev Quote I Follow</h2>
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Dev Quote" />
 </p>
 
 <br>
@@ -129,29 +137,23 @@
 <h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
-
-<a href="mailto:pankajkhicharabc3@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://linkedin.com/in/pankaj-kumar-499b86333">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/pankaj-choudhary786">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
+  <a href="mailto:pankajkhicharabc3@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  &nbsp;
+  <a href="https://linkedin.com/in/pankaj-kumar-499b86333">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/pankaj-choudhary786">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
 </p>
 
 <br>
 
-<h2 align="center">⭐ Thanks for visiting my profile! </h2>
+<h2 align="center">⭐ Thanks for visiting my profile!</h2>
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00BFFF&height=120&section=footer"/>
-
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00BFFF&height=120&section=footer" width="100%" alt="Footer Banner" />
 </div>
-
-<br>
