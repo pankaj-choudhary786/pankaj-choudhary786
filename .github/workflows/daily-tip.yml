@@ -39,4 +39,5 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.com"
           git add .
           git diff --staged --quiet || git commit -m "🔄 Daily tip"
+          git pull --rebase origin main
           git push   
