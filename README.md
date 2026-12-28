@@ -110,18 +110,24 @@
 
 <br>
 
-<h2 align="center">📊 GitHub Contribution Snake</h2>
+<h2 align="center">📊 GitHub Contribution Graph</h2>
 
 <p align="center">
-  <img src="github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pankaj-choudhary786&theme=dracula&hide_border=true" width="100%" alt="Contribution Graph" />
 </p>
 
 <br>
-
 <h2 align="center">🔥 GitHub Streak</h2>
 
 <p align="center">
   <img src="https://github-readme-streak-stats-eight.vercel.app?user=pankaj-choudhary786&theme=dracula&hide_border=true" alt="GitHub Streak" />
+</p>
+<br>
+
+<h2 align="center">🐍 GitHub Contribution Snake</h2>
+
+<p align="center">
+  <img src="github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 </p>
 
 <br>
