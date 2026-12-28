@@ -11,7 +11,7 @@
   <h1>Hi 👋, I'm Pankaj Choudhary</h1>
   
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Passionate+about+Generative+AI+%26+NLP;Prompt+Engineering+%26+Automation;Full+Stack+Development" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Passionate+about+Generative+AI+%26+NLP;Prompt+Engineering+%26+Automation;Full+Stack+Development;Artificial+Intelligence+%26+Machine+Learning " alt="Typing SVG" />
   </a>
 </div>
 
@@ -23,10 +23,10 @@
       <h2>⚡ About Me</h2>
       <ul>
         <li>📍 Based in <b>Jaipur, Rajasthan</b>.</li>
-        <li>👀 I’m passionate about software development, AI/ML, and exploring the power of prompt engineering.</li>
-        <li>🌱 I’m currently learning advanced topics in Natural Language Processing (NLP), Generative AI, and system design. Also on the way of becoming a full stack developer.</li>
+        <li>👀 I'm passionate about software development, AI/ML, and exploring the power of prompt engineering.</li>
+        <li>🌱 I'm currently learning advanced topics in Natural Language Processing (NLP), Generative AI, and system design. Also on the way of becoming a full stack developer.</li>
         <li>💡 Actively proposing innovative software solutions, OCR integrations, and RAG architectures in technical fests and hackathons.</li>
-        <li>💞️ I’m looking to collaborate on AI-driven applications, open-source tools, and projects involving prompt optimization and automation.</li>
+        <li>💞️ I'm looking to collaborate on AI-driven applications, open-source tools, and projects involving prompt optimization and automation.</li>
         <li>💬 Ask me about <b>React, Java, Python, full-stack development, or AI/ML</b>.</li>
         <li>📫 How to reach me: <a href="mailto:pankajkhicharabc3@gmail.com">📧 Email Me</a> | <a href="https://linkedin.com/in/pankaj-kumar-499b86333">🔗 LinkedIn</a></li>
         <li>😄 Pronouns: He/Him</li>
@@ -104,24 +104,24 @@
 <h2 align="center">📈 GitHub Analytics</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pankaj-choudhary786&show_icons=true&theme=dracula&hide_border=true" height="175" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pankaj-choudhary786&layout=compact&theme=dracula&hide_border=true" height="175" alt="Top Languages" />
+  <img src="https://github-stats-extended.vercel.app/api?username=pankaj-choudhary786&show_icons=true&theme=dracula&hide_border=true" height="175" alt="GitHub Stats" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=pankaj-choudhary786&layout=compact&theme=dracula&hide_border=true" height="175" alt="Top Languages" />
 </p>
 
 <br>
 
-<h2 align="center">📊 GitHub Contribution Graph</h2>
+<h2 align="center">📊 GitHub Contribution Snake</h2>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pankaj-choudhary786&theme=dracula&hide_border=true" width="100%" alt="Contribution Graph" />
-</p>   
+  <img src="github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+</p>
 
 <br>
 
 <h2 align="center">🔥 GitHub Streak</h2>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=pankaj-choudhary786&theme=dracula&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app?user=pankaj-choudhary786&theme=dracula&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <br>
@@ -131,6 +131,16 @@
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Dev Quote" />
 </p>
+
+<br>
+
+<h2 align="center">📌 Tip of the Day</h2>
+
+<!-- TIP_START -->
+
+> 💬 **Tip of the Day:** *(loading...)*
+
+<!-- TIP_END -->
 
 <br>
 
@@ -156,4 +166,4 @@
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8A2BE2,100:00BFFF&height=120&section=footer" width="100%" alt="Footer Banner" />
-</div>
+</div>   
