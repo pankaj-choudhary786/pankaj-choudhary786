@@ -1,0 +1,14 @@
+[
+  "💡 Tip: Use `git rebase -i` to squash messy commits before pushing.",
+  "🔥 RAG tip: Chunk your documents at 512 tokens for better retrieval accuracy.",
+  "⚡ Pro tip: `docker compose up --build` saves you a separate build step.",
+  "🤖 LLM tip: Few-shot prompting with 3-5 examples beats zero-shot for complex tasks.",
+  "🐍 Python tip: Use `pathlib.Path` over `os.path` for cleaner file operations.",
+  "🎯 React tip: Extract components when a single file exceeds 200 lines.",
+  "📦 AWS tip: Use S3 lifecycle policies to auto-tier old data to Glacier.",
+  "🧠 NLP tip: Always evaluate with a held-out test set — never tune on test data.",
+  "⚙️ Docker tip: Multi-stage builds can cut image size by 80%.",
+  "🚀 Dev tip: Write the test first, then the code. It changes how you think.",
+  "🔐 Security tip: Never hardcode API keys — use environment variables.",
+  "📐 System Design tip: Start with requirements, then scale horizontally."
+]   
