@@ -138,7 +138,7 @@
 
 <!-- TIP_START -->
 
-> 💬 **Tip of the Day:** *(loading...)*
+> 💬 **Tip of the Day:** 🔐 Security tip: Never hardcode API keys — use environment variables.
 
 <!-- TIP_END -->
 
