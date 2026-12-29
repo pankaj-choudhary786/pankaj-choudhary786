@@ -144,7 +144,7 @@
 
 <!-- TIP_START -->
 
-> 💬 **Tip of the Day:** 🔐 Security tip: Never hardcode API keys — use environment variables.
+> 💬 **Tip of the Day:** 📐 System Design tip: Start with requirements, then scale horizontally.
 
 <!-- TIP_END -->
 
