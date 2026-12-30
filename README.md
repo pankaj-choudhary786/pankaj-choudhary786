@@ -144,7 +144,7 @@
 
 <!-- TIP_START -->
 
-> 💬 **Tip of the Day:** 📐 System Design tip: Start with requirements, then scale horizontally.
+> 💬 **Tip of the Day:** 💡 Tip: Use `git rebase -i` to squash messy commits before pushing.
 
 <!-- TIP_END -->
 
