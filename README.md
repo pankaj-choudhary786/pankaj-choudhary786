@@ -144,7 +144,7 @@
 
 <!-- TIP_START -->
 
-> 💬 **Tip of the Day:** 💡 Tip: Use `git rebase -i` to squash messy commits before pushing.
+> 💬 **Tip of the Day:** 🔥 RAG tip: Chunk your documents at 512 tokens for better retrieval accuracy.
 
 <!-- TIP_END -->
 
