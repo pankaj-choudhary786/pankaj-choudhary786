@@ -144,7 +144,7 @@
 
 <!-- TIP_START -->
 
-> 💬 **Tip of the Day:** 🔥 RAG tip: Chunk your documents at 512 tokens for better retrieval accuracy.
+> 💬 **Tip of the Day:** ⚡ Pro tip: `docker compose up --build` saves you a separate build step.
 
 <!-- TIP_END -->
 
