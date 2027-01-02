@@ -144,7 +144,7 @@
 
 <!-- TIP_START -->
 
-> 💬 **Tip of the Day:** ⚡ Pro tip: `docker compose up --build` saves you a separate build step.
+> 💬 **Tip of the Day:** 🤖 LLM tip: Few-shot prompting with 3-5 examples beats zero-shot for complex tasks.
 
 <!-- TIP_END -->
 
